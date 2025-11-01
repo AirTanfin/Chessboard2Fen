@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Graphik-Light";
+  src: url(fonts/Graphik-Light.otf);
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik-Semibold";
+  src: url(fonts/Graphik-Semibold.otf);
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+header {
+  font-family: "Graphik-Semibold";
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+}
+
+body {
+  font-family: "Graphik-Light";
+  text-align: center;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding: 2rem;
+}
+
+.upload-container {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#image {
+  display: none;
+}
+
+.upload-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Graphik-Semibold";
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: #45a049;
+}
+
+#result-zone {
+  margin-top: 2rem;
+  padding: 1rem;
+  width: 80%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  background-color: #fafafa;
+  text-align: center;
+  font-family: "Graphik-Light";
+  color: #333;
+}
